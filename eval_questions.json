@@ -1,0 +1,38 @@
+[
+  {
+    "query": "How long do I have to return an unopened item?",
+    "expected": "returns:return-window"
+  },
+  {
+    "query": "Can a partially used item be returned?",
+    "expected": "returns:used-goods"
+  },
+  {
+    "query": "When are approved refunds issued?",
+    "expected": "returns:refund-processing"
+  },
+  {
+    "query": "How do I escalate a suspected security incident?",
+    "expected": "security:incident-escalation"
+  },
+  {
+    "query": "How do I reset my password?",
+    "expected": "security:password-reset"
+  },
+  {
+    "query": "What evidence do I submit for delivery damage?",
+    "expected": "delivery:delivery-damage"
+  },
+  {
+    "query": "Where is the shipment tracking reference?",
+    "expected": "delivery:shipment-tracking"
+  },
+  {
+    "query": "What is the weather in London?",
+    "expected": null
+  },
+  {
+    "query": "What is the boiling point of gold?",
+    "expected": null
+  }
+]
